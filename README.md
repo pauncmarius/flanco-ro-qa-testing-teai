@@ -1,202 +1,175 @@
 # flanco-ro-qa-testing-teai
 
-## Proiect TEAI – Testarea aplicației web Flanco.ro
+## TEAI Project – Testing the Flanco.ro Web Application
 
-Acest repository conține documentația și materialele realizate pentru proiectul TEAI privind testarea aplicației web **Flanco.ro**, o platformă de tip e-commerce destinată comercializării de produse electronice, electrocasnice, IT&C, gaming, auto, casă și grădină.
+This repository contains the documentation and materials produced for the TEAI project on testing the **Flanco.ro** web application, an e-commerce platform for selling electronics, home appliances, IT&C products, gaming gear, automotive accessories, and home & garden items.
 
-Proiectul urmărește analiza aplicației din perspectiva specificațiilor software, a cerințelor funcționale și nefuncționale, precum și definirea unui plan de testare software pentru principalele fluxuri ale platformei.
+The project focuses on analyzing the application from the perspective of software specifications, functional and non-functional requirements, and on defining a software test plan for the platform's main flows.
 
 ---
 
-## Autor
+## Author
 
 - **Paun Marius**
-- Proiect: **SIA-Echipa-24-FLANCO**
-- Aplicație analizată: **Flanco.ro**
-- Disciplina: **TEAI**
+- Project: **SIA-Echipa-24-FLANCO**
+- Application analyzed: **Flanco.ro**
+- Course: **TEAI**
 
 ---
 
-## Obiectivul proiectului
+## Project Objective
 
-Scopul proiectului este verificarea conformității aplicației Flanco.ro cu cerințele definite și identificarea problemelor care pot afecta funcționarea corectă, securitatea, performanța sau experiența utilizatorului.
+The purpose of the project is to verify the Flanco.ro application's compliance with the defined requirements and to identify issues that may affect correct functioning, security, performance, or user experience.
 
-Testarea urmărește validarea fluxurilor principale ale aplicației, precum:
+Testing focuses on validating the application's main flows, such as:
 
-- crearea și autentificarea contului de client;
-- navigarea prin catalogul de produse;
-- vizualizarea detaliilor produselor;
-- adăugarea produselor în coș;
-- rezervarea produselor în magazin;
-- alegerea metodelor de livrare și plată;
-- accesarea paginilor de suport, retur, garanții și service;
-- validarea formularelor;
-- verificarea accesului securizat la zona „Contul meu”.
+- creating and authenticating a customer account;
+- browsing the product catalog;
+- viewing product details;
+- adding products to the cart;
+- reserving products in-store;
+- choosing delivery and payment methods;
+- accessing support, returns, warranty, and service pages;
+- form validation;
+- verifying secure access to the "My Account" area.
 
 ---
 
-## Funcționalități analizate
+## Functionalities Analyzed
 
-Aplicația Flanco.ro a fost analizată pe baza următoarelor module principale:
+The Flanco.ro application was analyzed based on the following main modules:
 
-### 1. Administrarea contului client
+### 1. Customer Account Management
 
-- creare cont client;
-- autentificare în cont;
-- recuperare parolă;
-- acces la secțiunea „Contul meu”;
-- abonare la newsletter.
+- customer account creation;
+- account login;
+- password recovery;
+- access to the "My Account" section;
+- newsletter subscription.
 
-### 2. Gestiunea catalogului și explorarea produselor
+### 2. Catalog Management and Product Exploration
 
-- navigare pe categorii și subcategorii;
-- vizualizare produse;
-- afișare prețuri, reduceri și ratinguri;
-- consultare catalog digital;
-- verificare disponibilitate produse.
+- browsing categories and subcategories;
+- product viewing;
+- displaying prices, discounts, and ratings;
+- browsing the digital catalog;
+- checking product availability.
 
-### 3. Gestiunea coșului, rezervării și plății
+### 3. Cart, Reservation, and Payment Management
 
-- adăugare produse în coș;
-- vizualizare coș de cumpărături;
-- rezervare online și ridicare din magazin;
-- selectare județ, oraș și magazin;
-- alegere metodă de plată.
+- adding products to the cart;
+- viewing the shopping cart;
+- online reservation and in-store pickup;
+- selecting county, city, and store;
+- choosing a payment method.
 
-### 4. Livrare, retur, garanții și post-vânzare
+### 4. Delivery, Returns, Warranty, and After-Sales
 
-- livrare la domiciliu;
-- livrare la locker;
-- retur extins;
-- garanție extinsă;
-- service și suport post-vânzare.
+- home delivery;
+- locker delivery;
+- extended returns;
+- extended warranty;
+- service and after-sales support.
 
-### 5. Informare, asistență și servicii comerciale
+### 5. Information, Assistance, and Commercial Services
 
-- pagină de contact;
-- secțiune FAQ;
-- termeni și condiții;
-- informații despre plată;
-- campanii financiare;
+- contact page;
+- FAQ section;
+- terms and conditions;
+- payment information;
+- financing campaigns;
 - newsletter.
 
 ---
 
-## Tipuri de testare incluse
+## Types of Testing Included
 
-În cadrul proiectului au fost abordate următoarele tipuri de testare:
+The project covers the following types of testing:
 
-- testarea interfeței;
-- testarea pozitivă;
-- testarea negativă;
-- testarea valorilor limită;
-- testarea securității;
-- testarea fluxurilor principale;
-- testarea cerințelor de business;
-- testarea White Box;
-- testarea multibrowser;
-- testarea de stres;
-- testarea documentației;
-- testarea calității documentelor comerciale.
-
----
-
-## Componenta White Box
-
-Pentru testarea White Box a fost realizată o simulare în Python a unui modul de coș de cumpărături.
-
-Funcționalitățile simulate includ:
-
-- adăugarea produselor în coș;
-- calcularea TVA-ului;
-- calcularea totalului general;
-- eliminarea parțială sau integrală a produselor;
-- aplicarea unui voucher;
-- calcularea costului de transport;
-- verificarea autentificării înainte de finalizarea comenzii;
-- alegerea metodei de livrare și plată.
+- interface testing;
+- positive testing;
+- negative testing;
+- boundary value testing;
+- security testing;
+- main flow testing;
+- business requirement testing;
+- White Box testing;
+- cross-browser testing;
+- stress testing;
+- documentation testing;
+- commercial document quality testing.
 
 ---
 
-## Mediu de testare
+## White Box Component
 
-Testarea este realizată pentru următorul mediu:
+For White Box testing, a Python simulation of a shopping cart module was implemented.
 
-- Sistem de operare: Windows 10 / Windows 11;
-- Browsere: Google Chrome, Mozilla Firefox, Microsoft Edge, Safari;
-- Instrumente: DevTools, Python, Visual Studio Code, Playwright/TestCafe, JMeter, Word/Excel;
-- Aplicație testată: https://www.flanco.ro/
+Simulated functionalities include:
 
----
-
-## Structura recomandată a repository-ului
-
-```text
-flanco-ro-qa-testing-teai/
-│
-├── README.md
-├── documentatie/
-│   └── PaunMarius-TEAI.pdf
-│
-├── test-plan/
-│   └── plan-testare-flanco.md
-│
-├── test-cases/
-│   └── cazuri-testare-flanco.xlsx
-│
-├── white-box/
-│   └── cos_cumparaturi.py
-│
-├── reports/
-│   └── raport-testare-flanco.md
-│
-└── screenshots/
-    └── dovezi-testare/
-```
+- adding products to the cart;
+- VAT calculation;
+- calculating the grand total;
+- partial or full removal of products;
+- applying a voucher;
+- calculating shipping cost;
+- verifying authentication before completing the order;
+- choosing the delivery and payment method.
 
 ---
 
-## Cerințe nefuncționale urmărite
+## Testing Environment
 
-Proiectul include cerințe privind:
+Testing is carried out in the following environment:
 
-- performanța aplicației;
-- securitatea datelor personale;
-- utilizarea conexiunilor HTTPS;
-- compatibilitatea cu browsere moderne;
-- portabilitatea pe desktop și mobil;
-- mentenanța aplicației;
-- integritatea și validarea datelor.
+- Operating system: Windows 10 / Windows 11;
+- Browsers: Google Chrome, Mozilla Firefox, Microsoft Edge, Safari;
+- Tools: DevTools, Python, Visual Studio Code, Playwright/TestCafe, JMeter, Word/Excel;
+- Application under test: https://www.flanco.ro/
 
 ---
 
-## Rezultate urmărite
+## Non-Functional Requirements Tracked
 
-Prin acest proiect se urmărește:
+The project includes requirements regarding:
 
-- validarea fluxurilor principale ale aplicației;
-- identificarea defectelor funcționale și nefuncționale;
-- verificarea accesului corect în funcție de rolul utilizatorului;
-- verificarea securității și validării datelor;
-- documentarea testelor și a rezultatelor;
-- realizarea trasabilității între cerințe și cazurile de testare.
-
----
-
-## Observații
-
-Testarea este realizată pe funcționalitățile vizibile public ale aplicației Flanco.ro.
-
-Nu sunt testate:
-
-- infrastructura internă reală a aplicației;
-- codul sursă oficial Flanco.ro;
-- funcțiile interne de administrare;
-- tranzacții sau plăți reale;
-- integrări externe reale cu servicii bancare sau de livrare.
+- application performance;
+- personal data security;
+- use of HTTPS connections;
+- compatibility with modern browsers;
+- portability across desktop and mobile;
+- application maintenance;
+- data integrity and validation.
 
 ---
 
-## Status proiect
+## Expected Results
 
-Proiect realizat în scop academic pentru disciplina **TEAI**.
+This project aims to achieve:
+
+- validation of the application's main flows;
+- identification of functional and non-functional defects;
+- verification of correct access based on user role;
+- verification of data security and validation;
+- documentation of tests and results;
+- traceability between requirements and test cases.
+
+---
+
+## Notes
+
+Testing is performed on the publicly visible functionalities of the Flanco.ro application.
+
+The following are NOT tested:
+
+- the application's actual internal infrastructure;
+- Flanco.ro's official source code;
+- internal administration functions;
+- real transactions or payments;
+- real external integrations with banking or delivery services.
+
+---
+
+## Project Status
+
+Project carried out for academic purposes for the **TEAI** course.
